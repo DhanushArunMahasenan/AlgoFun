@@ -1,0 +1,800 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 55;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6603D647288E12CD00D237EB /* AlgoFunApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6603D646288E12CD00D237EB /* AlgoFunApp.swift */; };
+		6603D649288E12CD00D237EB /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6603D648288E12CD00D237EB /* ContentView.swift */; };
+		6603D64B288E12D000D237EB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6603D64A288E12D000D237EB /* Assets.xcassets */; };
+		6603D64E288E12D000D237EB /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6603D64D288E12D000D237EB /* Preview Assets.xcassets */; };
+		6603D658288E12D000D237EB /* AlgoFunTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6603D657288E12D000D237EB /* AlgoFunTests.swift */; };
+		6603D662288E12D100D237EB /* AlgoFunUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6603D661288E12D100D237EB /* AlgoFunUITests.swift */; };
+		6603D664288E12D100D237EB /* AlgoFunUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6603D663288E12D100D237EB /* AlgoFunUITestsLaunchTests.swift */; };
+		6603D673288E17AD00D237EB /* RectangleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6603D672288E17AD00D237EB /* RectangleView.swift */; };
+		6618186F29E499C7008D61C8 /* BubbleSort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6618186E29E499C7008D61C8 /* BubbleSort.swift */; };
+		6618187329E5CF3C008D61C8 /* bubble-sort.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6618187229E5CF3C008D61C8 /* bubble-sort.gif */; };
+		6618187529E5F6E9008D61C8 /* SelectionSort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6618187429E5F6E9008D61C8 /* SelectionSort.swift */; };
+		665255AA29E34A4500C0C368 /* linear-search-animation.gif in Resources */ = {isa = PBXBuildFile; fileRef = 665255A929E34A4500C0C368 /* linear-search-animation.gif */; };
+		665255AC29E471B900C0C368 /* BinarySearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 665255AB29E471B800C0C368 /* BinarySearch.swift */; };
+		665255B029E4787D00C0C368 /* binary-search-animation.gif in Resources */ = {isa = PBXBuildFile; fileRef = 665255AF29E4787D00C0C368 /* binary-search-animation.gif */; };
+		66C704E829E0E86500CCC767 /* LinearSearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66C704E729E0E86500CCC767 /* LinearSearch.swift */; };
+		66FE69A629E79663009665A1 /* Selection-sort.gif in Resources */ = {isa = PBXBuildFile; fileRef = 66FE69A529E79662009665A1 /* Selection-sort.gif */; };
+		66FE69A829E88512009665A1 /* MergeSort.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66FE69A729E88512009665A1 /* MergeSort.swift */; };
+		66FE69AA29E8926A009665A1 /* Merge-sort.gif in Resources */ = {isa = PBXBuildFile; fileRef = 66FE69A929E8926A009665A1 /* Merge-sort.gif */; };
+		75CBE537AD7F93F56D265AC4 /* Pods_AlgoFun_AlgoFunUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FFA217A9E75FE762B9878171 /* Pods_AlgoFun_AlgoFunUITests.framework */; };
+		B7227CCDFDA9851A2D364A8B /* Pods_AlgoFunTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 45931DC9A367860B5FE25F68 /* Pods_AlgoFunTests.framework */; };
+		FB77F8FF12B945FC2D364EC0 /* Pods_AlgoFun.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 51E0FE32C5DE93C588BAAC01 /* Pods_AlgoFun.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6603D654288E12D000D237EB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6603D63B288E12CD00D237EB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6603D642288E12CD00D237EB;
+			remoteInfo = AlgoFun;
+		};
+		6603D65E288E12D100D237EB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6603D63B288E12CD00D237EB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6603D642288E12CD00D237EB;
+			remoteInfo = AlgoFun;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0B033B7B870B4D14902A67DA /* Pods-AlgoFunTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AlgoFunTests.release.xcconfig"; path = "Target Support Files/Pods-AlgoFunTests/Pods-AlgoFunTests.release.xcconfig"; sourceTree = "<group>"; };
+		23E3219A5B7F6CB5A9DDDAB2 /* Pods-AlgoFun-AlgoFunUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AlgoFun-AlgoFunUITests.debug.xcconfig"; path = "Target Support Files/Pods-AlgoFun-AlgoFunUITests/Pods-AlgoFun-AlgoFunUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		40A0A11B8C38FE17BCD6E48B /* Pods-AlgoFun.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AlgoFun.debug.xcconfig"; path = "Target Support Files/Pods-AlgoFun/Pods-AlgoFun.debug.xcconfig"; sourceTree = "<group>"; };
+		45931DC9A367860B5FE25F68 /* Pods_AlgoFunTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AlgoFunTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CEBA4E4EC1152709FC1B861 /* Pods-AlgoFun.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AlgoFun.release.xcconfig"; path = "Target Support Files/Pods-AlgoFun/Pods-AlgoFun.release.xcconfig"; sourceTree = "<group>"; };
+		51E0FE32C5DE93C588BAAC01 /* Pods_AlgoFun.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AlgoFun.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6603D643288E12CD00D237EB /* AlgoFun.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AlgoFun.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6603D646288E12CD00D237EB /* AlgoFunApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgoFunApp.swift; sourceTree = "<group>"; };
+		6603D648288E12CD00D237EB /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		6603D64A288E12D000D237EB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6603D64D288E12D000D237EB /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		6603D653288E12D000D237EB /* AlgoFunTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AlgoFunTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6603D657288E12D000D237EB /* AlgoFunTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgoFunTests.swift; sourceTree = "<group>"; };
+		6603D65D288E12D100D237EB /* AlgoFunUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AlgoFunUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6603D661288E12D100D237EB /* AlgoFunUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgoFunUITests.swift; sourceTree = "<group>"; };
+		6603D663288E12D100D237EB /* AlgoFunUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlgoFunUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		6603D672288E17AD00D237EB /* RectangleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RectangleView.swift; sourceTree = "<group>"; };
+		6618186E29E499C7008D61C8 /* BubbleSort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BubbleSort.swift; sourceTree = "<group>"; };
+		6618187229E5CF3C008D61C8 /* bubble-sort.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; name = "bubble-sort.gif"; path = "../../../../../../Documents/bubble-sort.gif"; sourceTree = "<group>"; };
+		6618187429E5F6E9008D61C8 /* SelectionSort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionSort.swift; sourceTree = "<group>"; };
+		665255A929E34A4500C0C368 /* linear-search-animation.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; name = "linear-search-animation.gif"; path = "../../../../../../Documents/linear-search-animation.gif"; sourceTree = "<group>"; };
+		665255AB29E471B800C0C368 /* BinarySearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BinarySearch.swift; sourceTree = "<group>"; };
+		665255AF29E4787D00C0C368 /* binary-search-animation.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; name = "binary-search-animation.gif"; path = "../../../../../../Documents/binary-search-animation.gif"; sourceTree = "<group>"; };
+		66C704E729E0E86500CCC767 /* LinearSearch.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LinearSearch.swift; sourceTree = "<group>"; };
+		66FE69A529E79662009665A1 /* Selection-sort.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; name = "Selection-sort.gif"; path = "../../../../../../Documents/Selection-sort.gif"; sourceTree = "<group>"; };
+		66FE69A729E88512009665A1 /* MergeSort.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MergeSort.swift; sourceTree = "<group>"; };
+		66FE69A929E8926A009665A1 /* Merge-sort.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; name = "Merge-sort.gif"; path = "../../../../../../Documents/Merge-sort.gif"; sourceTree = "<group>"; };
+		BF66D55FC07BFB9AE3F5B319 /* Pods-AlgoFunTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AlgoFunTests.debug.xcconfig"; path = "Target Support Files/Pods-AlgoFunTests/Pods-AlgoFunTests.debug.xcconfig"; sourceTree = "<group>"; };
+		EE45B8281C4906FFA74876C1 /* Pods-AlgoFun-AlgoFunUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AlgoFun-AlgoFunUITests.release.xcconfig"; path = "Target Support Files/Pods-AlgoFun-AlgoFunUITests/Pods-AlgoFun-AlgoFunUITests.release.xcconfig"; sourceTree = "<group>"; };
+		FFA217A9E75FE762B9878171 /* Pods_AlgoFun_AlgoFunUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_AlgoFun_AlgoFunUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6603D640288E12CD00D237EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB77F8FF12B945FC2D364EC0 /* Pods_AlgoFun.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6603D650288E12D000D237EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7227CCDFDA9851A2D364A8B /* Pods_AlgoFunTests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6603D65A288E12D100D237EB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75CBE537AD7F93F56D265AC4 /* Pods_AlgoFun_AlgoFunUITests.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6603D63A288E12CD00D237EB = {
+			isa = PBXGroup;
+			children = (
+				6603D645288E12CD00D237EB /* AlgoFun */,
+				6603D656288E12D000D237EB /* AlgoFunTests */,
+				6603D660288E12D100D237EB /* AlgoFunUITests */,
+				6603D644288E12CD00D237EB /* Products */,
+				B2E17005E1A2B3B07F2FAA0E /* Pods */,
+				E559FDAE5E0479F62451C22A /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		6603D644288E12CD00D237EB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6603D643288E12CD00D237EB /* AlgoFun.app */,
+				6603D653288E12D000D237EB /* AlgoFunTests.xctest */,
+				6603D65D288E12D100D237EB /* AlgoFunUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6603D645288E12CD00D237EB /* AlgoFun */ = {
+			isa = PBXGroup;
+			children = (
+				660ACF3D28A72BF500C53777 /* Views */,
+				6603D646288E12CD00D237EB /* AlgoFunApp.swift */,
+				6603D64A288E12D000D237EB /* Assets.xcassets */,
+				6603D64C288E12D000D237EB /* Preview Content */,
+			);
+			path = AlgoFun;
+			sourceTree = "<group>";
+		};
+		6603D64C288E12D000D237EB /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				665255A929E34A4500C0C368 /* linear-search-animation.gif */,
+				66FE69A529E79662009665A1 /* Selection-sort.gif */,
+				6618187229E5CF3C008D61C8 /* bubble-sort.gif */,
+				66FE69A929E8926A009665A1 /* Merge-sort.gif */,
+				665255AF29E4787D00C0C368 /* binary-search-animation.gif */,
+				6603D64D288E12D000D237EB /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		6603D656288E12D000D237EB /* AlgoFunTests */ = {
+			isa = PBXGroup;
+			children = (
+				6603D657288E12D000D237EB /* AlgoFunTests.swift */,
+			);
+			path = AlgoFunTests;
+			sourceTree = "<group>";
+		};
+		6603D660288E12D100D237EB /* AlgoFunUITests */ = {
+			isa = PBXGroup;
+			children = (
+				6603D661288E12D100D237EB /* AlgoFunUITests.swift */,
+				6603D663288E12D100D237EB /* AlgoFunUITestsLaunchTests.swift */,
+			);
+			path = AlgoFunUITests;
+			sourceTree = "<group>";
+		};
+		660ACF3D28A72BF500C53777 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				6603D648288E12CD00D237EB /* ContentView.swift */,
+				66C704E729E0E86500CCC767 /* LinearSearch.swift */,
+				6603D672288E17AD00D237EB /* RectangleView.swift */,
+				665255AB29E471B800C0C368 /* BinarySearch.swift */,
+				6618186E29E499C7008D61C8 /* BubbleSort.swift */,
+				6618187429E5F6E9008D61C8 /* SelectionSort.swift */,
+				66FE69A729E88512009665A1 /* MergeSort.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B2E17005E1A2B3B07F2FAA0E /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				40A0A11B8C38FE17BCD6E48B /* Pods-AlgoFun.debug.xcconfig */,
+				4CEBA4E4EC1152709FC1B861 /* Pods-AlgoFun.release.xcconfig */,
+				23E3219A5B7F6CB5A9DDDAB2 /* Pods-AlgoFun-AlgoFunUITests.debug.xcconfig */,
+				EE45B8281C4906FFA74876C1 /* Pods-AlgoFun-AlgoFunUITests.release.xcconfig */,
+				BF66D55FC07BFB9AE3F5B319 /* Pods-AlgoFunTests.debug.xcconfig */,
+				0B033B7B870B4D14902A67DA /* Pods-AlgoFunTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		E559FDAE5E0479F62451C22A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				51E0FE32C5DE93C588BAAC01 /* Pods_AlgoFun.framework */,
+				FFA217A9E75FE762B9878171 /* Pods_AlgoFun_AlgoFunUITests.framework */,
+				45931DC9A367860B5FE25F68 /* Pods_AlgoFunTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6603D642288E12CD00D237EB /* AlgoFun */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6603D667288E12D100D237EB /* Build configuration list for PBXNativeTarget "AlgoFun" */;
+			buildPhases = (
+				7D1B0F272E002BD61D451F98 /* [CP] Check Pods Manifest.lock */,
+				6603D63F288E12CD00D237EB /* Sources */,
+				6603D640288E12CD00D237EB /* Frameworks */,
+				6603D641288E12CD00D237EB /* Resources */,
+				4F3AAA8CAED5D80ABD2E4C33 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AlgoFun;
+			productName = AlgoFun;
+			productReference = 6603D643288E12CD00D237EB /* AlgoFun.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6603D652288E12D000D237EB /* AlgoFunTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6603D66A288E12D100D237EB /* Build configuration list for PBXNativeTarget "AlgoFunTests" */;
+			buildPhases = (
+				3DAECF2637D212E9F7B0E0FF /* [CP] Check Pods Manifest.lock */,
+				6603D64F288E12D000D237EB /* Sources */,
+				6603D650288E12D000D237EB /* Frameworks */,
+				6603D651288E12D000D237EB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6603D655288E12D000D237EB /* PBXTargetDependency */,
+			);
+			name = AlgoFunTests;
+			productName = AlgoFunTests;
+			productReference = 6603D653288E12D000D237EB /* AlgoFunTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		6603D65C288E12D100D237EB /* AlgoFunUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6603D66D288E12D100D237EB /* Build configuration list for PBXNativeTarget "AlgoFunUITests" */;
+			buildPhases = (
+				9487A381B1128CDD07B1A2E5 /* [CP] Check Pods Manifest.lock */,
+				6603D659288E12D100D237EB /* Sources */,
+				6603D65A288E12D100D237EB /* Frameworks */,
+				6603D65B288E12D100D237EB /* Resources */,
+				1FDAE76636EF64E76E2DBD09 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6603D65F288E12D100D237EB /* PBXTargetDependency */,
+			);
+			name = AlgoFunUITests;
+			productName = AlgoFunUITests;
+			productReference = 6603D65D288E12D100D237EB /* AlgoFunUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6603D63B288E12CD00D237EB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1340;
+				LastUpgradeCheck = 1340;
+				TargetAttributes = {
+					6603D642288E12CD00D237EB = {
+						CreatedOnToolsVersion = 13.4.1;
+					};
+					6603D652288E12D000D237EB = {
+						CreatedOnToolsVersion = 13.4.1;
+						TestTargetID = 6603D642288E12CD00D237EB;
+					};
+					6603D65C288E12D100D237EB = {
+						CreatedOnToolsVersion = 13.4.1;
+						TestTargetID = 6603D642288E12CD00D237EB;
+					};
+				};
+			};
+			buildConfigurationList = 6603D63E288E12CD00D237EB /* Build configuration list for PBXProject "AlgoFun" */;
+			compatibilityVersion = "Xcode 13.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6603D63A288E12CD00D237EB;
+			productRefGroup = 6603D644288E12CD00D237EB /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6603D642288E12CD00D237EB /* AlgoFun */,
+				6603D652288E12D000D237EB /* AlgoFunTests */,
+				6603D65C288E12D100D237EB /* AlgoFunUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6603D641288E12CD00D237EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				665255B029E4787D00C0C368 /* binary-search-animation.gif in Resources */,
+				6603D64E288E12D000D237EB /* Preview Assets.xcassets in Resources */,
+				665255AA29E34A4500C0C368 /* linear-search-animation.gif in Resources */,
+				66FE69AA29E8926A009665A1 /* Merge-sort.gif in Resources */,
+				6618187329E5CF3C008D61C8 /* bubble-sort.gif in Resources */,
+				6603D64B288E12D000D237EB /* Assets.xcassets in Resources */,
+				66FE69A629E79663009665A1 /* Selection-sort.gif in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6603D651288E12D000D237EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6603D65B288E12D100D237EB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		1FDAE76636EF64E76E2DBD09 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AlgoFun-AlgoFunUITests/Pods-AlgoFun-AlgoFunUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AlgoFun-AlgoFunUITests/Pods-AlgoFun-AlgoFunUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AlgoFun-AlgoFunUITests/Pods-AlgoFun-AlgoFunUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		3DAECF2637D212E9F7B0E0FF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AlgoFunTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		4F3AAA8CAED5D80ABD2E4C33 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AlgoFun/Pods-AlgoFun-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-AlgoFun/Pods-AlgoFun-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-AlgoFun/Pods-AlgoFun-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		7D1B0F272E002BD61D451F98 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AlgoFun-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		9487A381B1128CDD07B1A2E5 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-AlgoFun-AlgoFunUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6603D63F288E12CD00D237EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6603D649288E12CD00D237EB /* ContentView.swift in Sources */,
+				6603D647288E12CD00D237EB /* AlgoFunApp.swift in Sources */,
+				6618187529E5F6E9008D61C8 /* SelectionSort.swift in Sources */,
+				66C704E829E0E86500CCC767 /* LinearSearch.swift in Sources */,
+				6603D673288E17AD00D237EB /* RectangleView.swift in Sources */,
+				665255AC29E471B900C0C368 /* BinarySearch.swift in Sources */,
+				6618186F29E499C7008D61C8 /* BubbleSort.swift in Sources */,
+				66FE69A829E88512009665A1 /* MergeSort.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6603D64F288E12D000D237EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6603D658288E12D000D237EB /* AlgoFunTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6603D659288E12D100D237EB /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6603D662288E12D100D237EB /* AlgoFunUITests.swift in Sources */,
+				6603D664288E12D100D237EB /* AlgoFunUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6603D655288E12D000D237EB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6603D642288E12CD00D237EB /* AlgoFun */;
+			targetProxy = 6603D654288E12D000D237EB /* PBXContainerItemProxy */;
+		};
+		6603D65F288E12D100D237EB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6603D642288E12CD00D237EB /* AlgoFun */;
+			targetProxy = 6603D65E288E12D100D237EB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		6603D665288E12D100D237EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		6603D666288E12D100D237EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6603D668288E12D100D237EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 40A0A11B8C38FE17BCD6E48B /* Pods-AlgoFun.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AlgoFun/Preview Content\"";
+				DEVELOPMENT_TEAM = 5F2RLJTA8U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhanusharun.AlgoFun;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		6603D669288E12D100D237EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4CEBA4E4EC1152709FC1B861 /* Pods-AlgoFun.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"AlgoFun/Preview Content\"";
+				DEVELOPMENT_TEAM = 5F2RLJTA8U;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhanusharun.AlgoFun;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		6603D66B288E12D100D237EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BF66D55FC07BFB9AE3F5B319 /* Pods-AlgoFunTests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9FS543L36;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhanush.AlgoFunTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlgoFun.app/AlgoFun";
+			};
+			name = Debug;
+		};
+		6603D66C288E12D100D237EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0B033B7B870B4D14902A67DA /* Pods-AlgoFunTests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9FS543L36;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhanush.AlgoFunTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AlgoFun.app/AlgoFun";
+			};
+			name = Release;
+		};
+		6603D66E288E12D100D237EB /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 23E3219A5B7F6CB5A9DDDAB2 /* Pods-AlgoFun-AlgoFunUITests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9FS543L36;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhanush.AlgoFunUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AlgoFun;
+			};
+			name = Debug;
+		};
+		6603D66F288E12D100D237EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EE45B8281C4906FFA74876C1 /* Pods-AlgoFun-AlgoFunUITests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Y9FS543L36;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dhanush.AlgoFunUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AlgoFun;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6603D63E288E12CD00D237EB /* Build configuration list for PBXProject "AlgoFun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6603D665288E12D100D237EB /* Debug */,
+				6603D666288E12D100D237EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6603D667288E12D100D237EB /* Build configuration list for PBXNativeTarget "AlgoFun" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6603D668288E12D100D237EB /* Debug */,
+				6603D669288E12D100D237EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6603D66A288E12D100D237EB /* Build configuration list for PBXNativeTarget "AlgoFunTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6603D66B288E12D100D237EB /* Debug */,
+				6603D66C288E12D100D237EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6603D66D288E12D100D237EB /* Build configuration list for PBXNativeTarget "AlgoFunUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6603D66E288E12D100D237EB /* Debug */,
+				6603D66F288E12D100D237EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6603D63B288E12CD00D237EB /* Project object */;
+}
